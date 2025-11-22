@@ -1,0 +1,37 @@
+{
+  "name": "cloudy-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord de modération",
+  "main": "src/start-bot.js",
+  "scripts": {
+    "start": "node src/start-bot.js",
+    "dev": "nodemon src/start-bot.js",
+    "deploy-commands": "node src/scripts/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "moderation",
+    "vue",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "form-data": "^4.0.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.0",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
